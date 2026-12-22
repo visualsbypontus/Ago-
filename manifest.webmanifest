@@ -1,7 +1,7 @@
 {
-  "name": "Ägo – allt du äger",
-  "short_name": "Ägo",
-  "description": "Samla skog, mark, maskiner, hus, avtal och det du hyr på ett ställe.",
+  "name": "Klarvy",
+  "short_name": "Klarvy",
+  "description": "En klar överblick över det praktiska i livet.",
   "lang": "sv",
   "start_url": "./",
   "scope": "./",
